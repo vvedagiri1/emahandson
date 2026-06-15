@@ -1,0 +1,100 @@
+{
+  "metadata": {
+    "projectType": "da"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": ["https://wknd-trendsetters.site"],
+      "description": "WKND Trendsetters homepage with hero, content sections, and featured blocks",
+      "blocks": [
+        {
+          "name": "hero-intro",
+          "instances": ["header.secondary-section .grid-layout.grid-gap-xxl"]
+        },
+        {
+          "name": "columns-article",
+          "instances": ["section.section:has(.breadcrumbs) .grid-layout"]
+        },
+        {
+          "name": "cards-gallery",
+          "instances": ["section.secondary-section:has(.utility-aspect-1x1) .grid-layout.desktop-4-column"]
+        },
+        {
+          "name": "tabs-testimonial",
+          "instances": [".tabs-wrapper"]
+        },
+        {
+          "name": "cards-article",
+          "instances": ["section.secondary-section:has(.article-card) .grid-layout.desktop-4-column"]
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [".faq-list"]
+        },
+        {
+          "name": "hero-overlay",
+          "instances": ["section.inverse-section .utility-position-relative"]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1-hero",
+          "name": "Hero intro",
+          "selector": "header.secondary-section",
+          "style": "secondary",
+          "blocks": ["hero-intro"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2-article",
+          "name": "Article intro",
+          "selector": "section.section:has(.breadcrumbs)",
+          "style": null,
+          "blocks": ["columns-article"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3-gallery",
+          "name": "Style gallery",
+          "selector": "section.secondary-section:has(.utility-aspect-1x1)",
+          "style": "secondary",
+          "blocks": ["cards-gallery"],
+          "defaultContent": ["section.secondary-section:has(.utility-aspect-1x1) .utility-text-align-center"]
+        },
+        {
+          "id": "section-4-testimonials",
+          "name": "Testimonials",
+          "selector": "section.section:has(.tabs-wrapper)",
+          "style": null,
+          "blocks": ["tabs-testimonial"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5-articles",
+          "name": "Latest articles",
+          "selector": "section.secondary-section:has(.article-card)",
+          "style": "secondary",
+          "blocks": ["cards-article"],
+          "defaultContent": ["section.secondary-section:has(.article-card) .utility-text-align-center"]
+        },
+        {
+          "id": "section-6-faq",
+          "name": "FAQ",
+          "selector": "section.section:has(.faq-list)",
+          "style": null,
+          "blocks": ["accordion-faq"],
+          "defaultContent": ["section.section:has(.faq-list) .grid-layout > div:first-child"]
+        },
+        {
+          "id": "section-7-cta",
+          "name": "Closing CTA banner",
+          "selector": "section.inverse-section",
+          "style": "inverse",
+          "blocks": ["hero-overlay"],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}
